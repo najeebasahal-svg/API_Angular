@@ -1,0 +1,13 @@
+# ---------- Angular ----------
+node_modules/
+dist/
+.angular/
+
+# ---------- ASP.NET ----------
+bin/
+obj/
+.vs/
+
+# ---------- General ----------
+*.log
+.env
